@@ -1,6 +1,6 @@
 # AntiGem mini apps
 
-Mini apps for [AntiGem](https://github.com/Santoshkurmi/antigem): small HTML/CSS/JS apps that run inside AntiGem like
+Mini apps for [AntiGem](https://github.com/serajuddinkhan322-hue/My-SYZ-0.1): small HTML/CSS/JS apps that run inside AntiGem like
 real Android apps (their own icon and Recents card, native storage, files, network, notifications…). AntiGem's
 **Mini Apps → Get apps** screen lists the apps of this repository and installs or updates them like an app store.
 
@@ -24,7 +24,7 @@ antigem-mini-apps.json    the catalog AntiGem reads                        (gene
 tools/agapp.mjs           packages, signs and publishes (Node 18+, no dependencies)
 ```
 
-AntiGem reads `https://raw.githubusercontent.com/Santoshkurmi/antigem_mini_apps/HEAD/antigem-mini-apps.json` and
+AntiGem reads `https://raw.githubusercontent.com/serajuddinkhan322-hue/syz-mini-apps/HEAD/syz-mini-apps.json` and
 the files it points to, so `dist/` and the catalog must be committed.
 
 ## Why packages are signed
